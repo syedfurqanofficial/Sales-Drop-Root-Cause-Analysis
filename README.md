@@ -22,7 +22,7 @@ We can review your problems together via Zoom or other video platforms, analyze 
 
 You can reach us directly:
 
-WhatsApp: wa.me/+923160108579
+WhatsApp: http://wa.me/+923160108579
 
 Email: syedfurqan042@gmail.com
 
